@@ -2,7 +2,7 @@
 
 ![SQL](https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge)
 ![DBMS](https://img.shields.io/badge/DBMS-Course%20Project-success?style=for-the-badge)
-![Normalization](https://img.shields.io/badge/Database-3NF-orange?style=for-the-badge)
+![Normalization](https://img.shields.io/badge/Database-BCNF-orange?style=for-the-badge)
 
 A DBMS course project that models a modern music streaming platform. The database manages listeners, artists, albums, songs, playlists, subscriptions, advertisements, and streaming analytics using an efficient relational database design.
 
@@ -31,20 +31,22 @@ A DBMS course project that models a modern music streaming platform. The databas
 
 ```text
 StreamDB/
-│
-├── README.md
-├── docs/
-│   ├── Project_Report.pdf
-│   └── ERD_Normalization.pdf
-│
-├── sql/
-│   ├── 01_DDL_Script.sql
-│   ├── 02_Insert_Data.sql
-│   ├── 03_Basic_Queries.sql
-│   └── 04_Advanced_Queries.sql
-│
-└── images/
-    └── ER_Diagram.png
+├── Data
+│   └── insert_data.sql
+├── DDL
+│   └── create_tables.sql
+├── Design
+│   ├── ER-model
+│   │   ├── SC-ERD.jpg
+│   │   └── SC-ERD.pdf
+│   └── Relational-model
+│       ├── Relational_Schema.dia
+│       └── Relational_Schema.jpeg
+├── Normalization
+│   └── proofs.pdf
+├── Queries
+│   └── sample_queries.sql
+└── README.md
 ```
 
 ---
@@ -132,7 +134,7 @@ All entities are connected using **Primary Keys**, **Foreign Keys**, and relatio
 - SQL
 - Relational Database Management System (RDBMS)
 - ER Modeling
-- Database Normalization (3NF)
+- Database Normalization (BCNF)
 
 ---
 
